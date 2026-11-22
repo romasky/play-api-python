@@ -1,0 +1,61 @@
+{
+  "id": "evt_da23c3d11b094467",
+  "method": "POST",
+  "path": "/api/v1/webhooks/in/5a4ad874-440c-41d3-a28e-1949140c055a",
+  "headers": {
+    "Accept": [
+      "*/*"
+    ],
+    "Accept-Encoding": [
+      "gzip, br"
+    ],
+    "Cdn-Loop": [
+      "cloudflare; loops=1"
+    ],
+    "Cf-Connecting-Ip": [
+      "48.217.180.212"
+    ],
+    "Cf-Ipcountry": [
+      "US"
+    ],
+    "Cf-Ray": [
+      "a5e926f0bfb7a616-AMS"
+    ],
+    "Cf-Visitor": [
+      "{\"scheme\":\"https\"}"
+    ],
+    "Content-Length": [
+      "0"
+    ],
+    "User-Agent": [
+      "python-httpx2/2.12.0"
+    ],
+    "X-Custom": [
+      "one",
+      "two"
+    ],
+    "X-Forwarded-For": [
+      "48.217.180.212, 172.70.46.72"
+    ],
+    "X-Forwarded-Proto": [
+      "https"
+    ],
+    "X-Real-Ip": [
+      "172.70.46.72"
+    ]
+  },
+  "query": {
+    "a": [
+      "1",
+      "2"
+    ]
+  },
+  "headers_truncated": false,
+  "query_truncated": false,
+  "content_type": "",
+  "body_size": 0,
+  "body_encoding": "utf8",
+  "remote_ip": "48.217.180.212",
+  "signature_valid": null,
+  "received_at": "2026-11-22T16:01:19.542Z"
+}
