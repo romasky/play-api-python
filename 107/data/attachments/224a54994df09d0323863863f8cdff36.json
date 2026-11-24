@@ -1,0 +1,10 @@
+{
+  "success": false,
+  "error": {
+    "code": "INVALID_DELAY",
+    "message": "delay must be a finite number >= 0",
+    "details": "delay must be a finite number >= 0: not a finite number: \"Inf\""
+  },
+  "timestamp": "2026-11-24T19:25:59.002669271Z",
+  "request_id": "5fa243c2-c6ea-4f81-a217-ff5a16b3a6d3"
+}
