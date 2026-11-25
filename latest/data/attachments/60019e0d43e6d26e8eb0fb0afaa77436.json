@@ -1,0 +1,23 @@
+{
+  "date": "Wed, 25 Nov 2026 18:31:05 GMT",
+  "content-type": "application/json; charset=utf-8",
+  "content-length": "265",
+  "connection": "keep-alive",
+  "server": "cloudflare",
+  "access-control-allow-credentials": "true",
+  "access-control-allow-headers": "Content-Type, Authorization, X-Requested-With",
+  "access-control-allow-methods": "GET, POST, PUT, PATCH, DELETE, HEAD, OPTIONS",
+  "access-control-expose-headers": "Link, X-Total-Count, X-Request-ID",
+  "access-control-max-age": "600",
+  "x-request-id": "2ea52e05-6cf1-4c1b-b5b7-27b2f62e78eb",
+  "strict-transport-security": "max-age=31536000; includeSubDomains",
+  "x-frame-options": "SAMEORIGIN",
+  "x-content-type-options": "nosniff",
+  "referrer-policy": "strict-origin-when-cross-origin",
+  "content-security-policy": "default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' https://www.googletagmanager.com https://www.google.com https://www.gstatic.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self' data:; connect-src 'self' wss://play-qa.com wss://www.play-qa.com https://www.googletagmanager.com https://www.google-analytics.com https://region1.google-analytics.com; frame-src 'self' https://www.google.com; frame-ancestors 'self';",
+  "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+  "cf-cache-status": "DYNAMIC",
+  "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=3ia9Ox%2F2Av11%2B6%2Bvp1hfMWL6wTGJkluiGqYYj3q%2Bd0keVsrTAddGK7G8YBeqWolLCj0J21vSFpXLV66RLetky9NywPuzngle%2BTjGd7up5UNf6PvBaU15xs%2Fn4QTJHg8zjpg%3D\"}]}",
+  "cf-ray": "a602ba6efe0f2f7a-LAX",
+  "alt-svc": "h3=\":443\"; ma=86400"
+}
