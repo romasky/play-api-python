@@ -1,0 +1,76 @@
+{
+  "users": [
+    {
+      "id": "6b0876bbeb12c1706fd981b3",
+      "email": "sandbox-90d263220816d705c4075281f5e45375@play-qa.com",
+      "username": "sandbox_90d263220816d705c407",
+      "profile": {
+        "first_name": "Sandbox",
+        "last_name": "User"
+      },
+      "contacts": {
+        "phone_verified": false
+      },
+      "address": {},
+      "employment": {},
+      "settings": {
+        "language": "",
+        "timezone": "",
+        "theme": "",
+        "notifications_enabled": false,
+        "email_notifications": false,
+        "sms_notifications": false,
+        "two_factor_enabled": false,
+        "private_profile": false
+      },
+      "metadata": {
+        "created_at": "2026-11-26T18:13:15.135Z",
+        "updated_at": "2026-11-26T18:13:15.135Z",
+        "expires_at": "2026-11-27T18:13:15.135Z",
+        "login_count": 0,
+        "is_active": true,
+        "is_verified": false,
+        "is_premium": false,
+        "role": "user"
+      }
+    },
+    {
+      "id": "6b0876baeb12c1706fd981b1",
+      "email": "zp20kfbjka@play-qa.com",
+      "username": "user_h7u413xx",
+      "profile": {
+        "first_name": "Melissa",
+        "last_name": "Martinez"
+      },
+      "contacts": {
+        "phone_verified": false
+      },
+      "address": {},
+      "employment": {},
+      "settings": {
+        "language": "",
+        "timezone": "",
+        "theme": "",
+        "notifications_enabled": false,
+        "email_notifications": false,
+        "sms_notifications": false,
+        "two_factor_enabled": false,
+        "private_profile": false
+      },
+      "metadata": {
+        "created_at": "2026-11-26T18:13:14.506Z",
+        "updated_at": "2026-11-26T18:13:14.506Z",
+        "expires_at": "2026-11-27T18:13:14.506Z",
+        "login_count": 0,
+        "is_active": true,
+        "is_verified": false,
+        "is_premium": false,
+        "role": "user"
+      }
+    }
+  ],
+  "page": 1,
+  "per_page": 2,
+  "total": 847,
+  "total_pages": 424
+}
