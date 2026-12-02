@@ -1,0 +1,76 @@
+{
+  "users": [
+    {
+      "id": "6b0fad47eb12c1706fd993e6",
+      "email": "sandbox-2d4b7613657914946072573c9f39a90a@play-qa.com",
+      "username": "sandbox_2d4b7613657914946072",
+      "profile": {
+        "first_name": "Sandbox",
+        "last_name": "User"
+      },
+      "contacts": {
+        "phone_verified": false
+      },
+      "address": {},
+      "employment": {},
+      "settings": {
+        "language": "",
+        "timezone": "",
+        "theme": "",
+        "notifications_enabled": false,
+        "email_notifications": false,
+        "sms_notifications": false,
+        "two_factor_enabled": false,
+        "private_profile": false
+      },
+      "metadata": {
+        "created_at": "2026-12-02T05:31:51.307Z",
+        "updated_at": "2026-12-02T05:31:51.307Z",
+        "expires_at": "2026-12-03T05:31:51.307Z",
+        "login_count": 0,
+        "is_active": true,
+        "is_verified": false,
+        "is_premium": false,
+        "role": "user"
+      }
+    },
+    {
+      "id": "6b0fad46eb12c1706fd993e5",
+      "email": "zl6165t8zd@play-qa.com",
+      "username": "user_qrrcf2s3",
+      "profile": {
+        "first_name": "Deborah",
+        "last_name": "Brooks"
+      },
+      "contacts": {
+        "phone_verified": false
+      },
+      "address": {},
+      "employment": {},
+      "settings": {
+        "language": "",
+        "timezone": "",
+        "theme": "",
+        "notifications_enabled": false,
+        "email_notifications": false,
+        "sms_notifications": false,
+        "two_factor_enabled": false,
+        "private_profile": false
+      },
+      "metadata": {
+        "created_at": "2026-12-02T05:31:50.669Z",
+        "updated_at": "2026-12-02T05:31:50.669Z",
+        "expires_at": "2026-12-03T05:31:50.669Z",
+        "login_count": 0,
+        "is_active": true,
+        "is_verified": false,
+        "is_premium": false,
+        "role": "user"
+      }
+    }
+  ],
+  "page": 1,
+  "per_page": 2,
+  "total": 348,
+  "total_pages": 174
+}

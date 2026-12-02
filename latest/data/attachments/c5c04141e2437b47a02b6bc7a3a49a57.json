@@ -1,0 +1,10 @@
+{
+  "success": false,
+  "error": {
+    "code": "INVALID_TIMEOUT",
+    "message": "after must be a finite number >= 0",
+    "details": "after must be a finite number >= 0: not a finite number: \"NaN\""
+  },
+  "timestamp": "2026-12-02T05:32:41.48642975Z",
+  "request_id": "c67d7cb9-871a-4b7a-8036-b1aa311e47c3"
+}
