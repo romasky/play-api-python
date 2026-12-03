@@ -1,0 +1,10 @@
+{
+  "success": false,
+  "error": {
+    "code": "INVALID_TOKEN_FORMAT",
+    "message": "Invalid token format",
+    "details": "the token is not a well-formed JWT: token is malformed: token contains an invalid number of segments"
+  },
+  "timestamp": "2026-12-03T09:58:42.765606476Z",
+  "request_id": "9e7e812e-d0a5-4e55-aeae-9e5ddc0d4e73"
+}
