@@ -1,0 +1,10 @@
+{
+  "success": false,
+  "error": {
+    "code": "WEBHOOK_NOT_FOUND",
+    "message": "Webhook inbox not found",
+    "details": "The token is unknown or the inbox has expired (inboxes live for 2 hours)"
+  },
+  "timestamp": "2026-12-06T16:56:50.102715363Z",
+  "request_id": "7650a413-c99b-41ef-aa5b-0c3c1379f9c7"
+}
