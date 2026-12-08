@@ -1,0 +1,20 @@
+{
+  "success": true,
+  "header": {
+    "alg": "none",
+    "typ": "JWT"
+  },
+  "payload": {
+    "email": "ckar399hwq@play-qa.com",
+    "exp": 1796728060,
+    "iat": 1796727160,
+    "iss": "play-qa.com",
+    "jti": "de2a121a4a78cd719c5bf6971cb749aa",
+    "sub": "6b17e178eb12c1706fd9aab0",
+    "type": "access"
+  },
+  "signature_valid": false,
+  "expired": false,
+  "expires_at": "2026-12-08T11:07:40Z",
+  "issued_at": "2026-12-08T10:52:40Z"
+}

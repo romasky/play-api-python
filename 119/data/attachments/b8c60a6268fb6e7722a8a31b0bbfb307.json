@@ -1,0 +1,72 @@
+{
+  "id": "6b17e17eeb12c1706fd9aab9",
+  "email": "5rn4rop4jg@play-qa.com",
+  "username": "user_gprk1v3h",
+  "access_token": "usr_1796727166_9396f2c65ef79246f95a315ff46df34a",
+  "profile": {
+    "first_name": "Christopher",
+    "last_name": "Fields",
+    "middle_name": "Michael",
+    "avatar_url": "https://example.com/avatar.jpg",
+    "bio": "Short bio here.",
+    "date_of_birth": "1990-01-15",
+    "gender": "other",
+    "interests": [
+      "coding",
+      "travel"
+    ]
+  },
+  "contacts": {
+    "phone": "+16633357403",
+    "phone_verified": false,
+    "telegram": "@tester",
+    "whatsapp": "+16340578619",
+    "linkedin": "https://linkedin.com/in/tester",
+    "github": "https://github.com/tester",
+    "website": "https://tester.dev"
+  },
+  "address": {
+    "country": "US",
+    "state": "California",
+    "city": "San Francisco",
+    "street": "Market St",
+    "building": "100",
+    "apartment": "5A",
+    "zip_code": "94105",
+    "coordinates": {
+      "latitude": 37.7749,
+      "longitude": -122.4194
+    }
+  },
+  "employment": {
+    "status": "employed",
+    "company": "Acme Inc",
+    "position": "Engineer",
+    "department": "R&D",
+    "start_date": "2020-03-01",
+    "salary": {
+      "amount": 120000,
+      "currency": "USD"
+    }
+  },
+  "settings": {
+    "language": "en",
+    "timezone": "America/Los_Angeles",
+    "theme": "dark",
+    "notifications_enabled": true,
+    "email_notifications": false,
+    "sms_notifications": false,
+    "two_factor_enabled": false,
+    "private_profile": false
+  },
+  "metadata": {
+    "created_at": "2026-12-08T10:52:46.72918003Z",
+    "updated_at": "2026-12-08T10:52:46.72918003Z",
+    "expires_at": "2026-12-09T10:52:46.72918003Z",
+    "login_count": 0,
+    "is_active": true,
+    "is_verified": false,
+    "is_premium": false,
+    "role": "user"
+  }
+}
