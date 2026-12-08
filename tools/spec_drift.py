@@ -28,11 +28,19 @@ from play_api.config import settings  # noqa: E402
 # Swagger is served next to the API, not under /api/v1 — so not in play_api.api.paths, and fetched directly
 # (no Allure step, no contract: this is tooling, not a test).
 SPEC_PATH = "/swagger/doc.json"
+# The live Swagger document also publishes the separate frontend account API.  This project
+# exercises the User API represented by docs/openapi.json; account routes are not part of that
+# contract and have no corresponding client/services or feature matrix.
+OUT_OF_SCOPE_PATH_PREFIXES = ("/account",)
 
 
 def operations(spec: dict[str, Any]) -> dict[str, set[str]]:
     """{"GET /users/get/{id}": {"200", "401", "404", "500"}, …}"""
-    return {f"{method} {path}": set(op.get("responses", {})) for method, path, op in iter_operations(spec)}
+    return {
+        f"{method} {path}": set(op.get("responses", {}))
+        for method, path, op in iter_operations(spec)
+        if not path.startswith(OUT_OF_SCOPE_PATH_PREFIXES)
+    }
 
 
 def diff(old: dict[str, set[str]], new: dict[str, set[str]]) -> list[str]:
