@@ -1,0 +1,10 @@
+{
+  "success": false,
+  "error": {
+    "code": "INVALID_JWT_FORMAT",
+    "message": "The value is not a well-formed JWT",
+    "details": "the token is not a well-formed JWT: the payload segment is not a JSON object"
+  },
+  "timestamp": "2026-12-08T10:22:42.315262381Z",
+  "request_id": "d8dab0b6-67b3-41a4-aa4b-12c5a40339ab"
+}
