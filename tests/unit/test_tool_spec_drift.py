@@ -39,6 +39,13 @@ def test_operations_maps_each_operation_to_its_response_codes() -> None:
     }
 
 
+def test_operations_ignores_the_separate_account_api() -> None:
+    spec = {"paths": {"/account/me": {"get": {"responses": {"200": {}}}}, **OLD["paths"]}}
+
+    assert "/account/me" not in spec_drift.operations(spec)
+    assert "GET /users/get/{id}" in spec_drift.operations(spec)
+
+
 def test_diff_lists_new_removed_and_changed_operations_sorted() -> None:
     assert spec_drift.diff(spec_drift.operations(OLD), spec_drift.operations(NEW)) == [
         "+ GET /fresh  (new operation: 200, 500)",
