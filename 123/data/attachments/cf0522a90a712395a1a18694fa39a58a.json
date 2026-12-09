@@ -1,0 +1,10 @@
+{
+  "success": false,
+  "error": {
+    "code": "INVALID_SEED",
+    "message": "seed must be a 64-bit decimal integer",
+    "details": "seed must be a 64-bit decimal integer: \"abc\""
+  },
+  "timestamp": "2026-12-09T23:12:12.620359385Z",
+  "request_id": "edbcb2ff-7641-4d96-84af-a46db3ffec59"
+}
