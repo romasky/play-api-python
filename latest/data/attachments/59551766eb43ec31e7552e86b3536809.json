@@ -1,0 +1,27 @@
+{
+  "method": "POST",
+  "path": "/api/v1/chaos/echo",
+  "headers": {
+    "Accept": "*/*",
+    "Accept-Encoding": "gzip, br",
+    "Cdn-Loop": "cloudflare; loops=1",
+    "Cf-Connecting-Ip": "20.40.222.99",
+    "Cf-Ipcountry": "US",
+    "Cf-Ray": "a688e3c778799007-AMS",
+    "Cf-Visitor": "{\"scheme\":\"https\"}",
+    "Content-Length": "7",
+    "Content-Type": "application/json",
+    "User-Agent": "python-httpx2/2.12.0",
+    "X-Forwarded-For": "20.40.222.99, 172.71.95.100",
+    "X-Forwarded-Proto": "https",
+    "X-Real-Ip": "172.71.95.100"
+  },
+  "query": {},
+  "body": {
+    "x": 1
+  },
+  "raw_body": "{\"x\":1}",
+  "truncated": false,
+  "client_ip": "20.40.222.99",
+  "request_id": "d54505a0-78c8-494a-bbc8-a6f5bec794b4"
+}
