@@ -1,0 +1,10 @@
+{
+  "success": false,
+  "error": {
+    "code": "INVALID_STATUS_CODE",
+    "message": "status code must be an integer in 200-599",
+    "details": "status code must be an integer in 200-599: \"1e2\" is not an integer"
+  },
+  "timestamp": "2026-12-12T23:48:11.990688311Z",
+  "request_id": "54af359a-640d-4f14-b006-43b8a47bdc99"
+}

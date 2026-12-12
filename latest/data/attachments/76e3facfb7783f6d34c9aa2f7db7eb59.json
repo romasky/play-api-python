@@ -1,0 +1,10 @@
+{
+  "success": false,
+  "error": {
+    "code": "VALIDATION_ERROR",
+    "message": "Invalid query parameter",
+    "details": "interval_ms must be between 100 and 2000"
+  },
+  "timestamp": "2026-12-12T23:48:09.533437591Z",
+  "request_id": "3f5518ae-e9c5-4e43-941a-405432218965"
+}
