@@ -1,0 +1,10 @@
+{
+  "success": false,
+  "error": {
+    "code": "INVALID_DOMAIN",
+    "message": "Invalid domain. Use POST /mail/create without a domain field to get the default, or check the API docs for allowed domains.",
+    "details": "invalid domain"
+  },
+  "timestamp": "2026-12-15T04:41:04.051252522Z",
+  "request_id": "d0fe3517-4a1f-444a-8305-e8c6b01f36fb"
+}
