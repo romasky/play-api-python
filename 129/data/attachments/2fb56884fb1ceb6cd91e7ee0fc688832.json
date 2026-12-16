@@ -1,0 +1,10 @@
+{
+  "success": false,
+  "error": {
+    "code": "VALIDATION_ERROR",
+    "message": "Invalid request body",
+    "details": "qty must be at most 1000 characters long"
+  },
+  "timestamp": "2026-12-16T03:33:18.332864805Z",
+  "request_id": "5a6d5b0c-542e-493d-896a-8e469f8d3a90"
+}
