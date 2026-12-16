@@ -1,0 +1,10 @@
+{
+  "success": false,
+  "error": {
+    "code": "VALIDATION_ERROR",
+    "message": "Invalid request body",
+    "details": "Expected {\"role\":\"user\"} or {\"role\":\"admin\"}"
+  },
+  "timestamp": "2026-12-16T18:43:13.476155908Z",
+  "request_id": "7ce2c3de-e6dd-4c8c-a7e9-415d76c52a1a"
+}

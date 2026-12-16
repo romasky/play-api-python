@@ -1,0 +1,10 @@
+{
+  "success": false,
+  "error": {
+    "code": "VALIDATION_ERROR",
+    "message": "Invalid request body",
+    "details": "json: cannot unmarshal number into Go struct field StoreLoginRequest.username of type string"
+  },
+  "timestamp": "2026-12-16T18:49:25.414356449Z",
+  "request_id": "ea7be943-2378-4cef-b6d3-1ebce4f618e8"
+}
