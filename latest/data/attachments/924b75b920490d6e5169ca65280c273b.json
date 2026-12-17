@@ -1,0 +1,76 @@
+{
+  "users": [
+    {
+      "id": "6b23f839eb12c1706fd9d300",
+      "email": "onze9skgli@play-qa.com",
+      "username": "user_00dt38cc",
+      "profile": {
+        "first_name": "James",
+        "last_name": "Silva"
+      },
+      "contacts": {
+        "phone_verified": false
+      },
+      "address": {},
+      "employment": {},
+      "settings": {
+        "language": "",
+        "timezone": "",
+        "theme": "",
+        "notifications_enabled": false,
+        "email_notifications": false,
+        "sms_notifications": false,
+        "two_factor_enabled": false,
+        "private_profile": false
+      },
+      "metadata": {
+        "created_at": "2026-12-17T14:56:57.397Z",
+        "updated_at": "2026-12-17T14:56:57.397Z",
+        "expires_at": "2026-12-18T14:56:57.397Z",
+        "login_count": 0,
+        "is_active": true,
+        "is_verified": false,
+        "is_premium": false,
+        "role": "user"
+      }
+    },
+    {
+      "id": "6b23f838eb12c1706fd9d2fe",
+      "email": "sandbox-cd564c071426fbc49dd8b46d75332dbb@play-qa.com",
+      "username": "sandbox_cd564c071426fbc49dd8",
+      "profile": {
+        "first_name": "Sandbox",
+        "last_name": "User"
+      },
+      "contacts": {
+        "phone_verified": false
+      },
+      "address": {},
+      "employment": {},
+      "settings": {
+        "language": "",
+        "timezone": "",
+        "theme": "",
+        "notifications_enabled": false,
+        "email_notifications": false,
+        "sms_notifications": false,
+        "two_factor_enabled": false,
+        "private_profile": false
+      },
+      "metadata": {
+        "created_at": "2026-12-17T14:56:56.657Z",
+        "updated_at": "2026-12-17T14:56:56.657Z",
+        "expires_at": "2026-12-18T14:56:56.657Z",
+        "login_count": 0,
+        "is_active": true,
+        "is_verified": false,
+        "is_premium": false,
+        "role": "user"
+      }
+    }
+  ],
+  "page": 1,
+  "per_page": 2,
+  "total": 823,
+  "total_pages": 412
+}
