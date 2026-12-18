@@ -1,0 +1,10 @@
+{
+  "success": false,
+  "error": {
+    "code": "VALIDATION_ERROR",
+    "message": "Invalid request body",
+    "details": "status must be one of: employed unemployed student retired freelancer"
+  },
+  "timestamp": "2026-12-18T14:47:03.054603082Z",
+  "request_id": "b2d7ca76-dbc3-4429-84dc-df2d3e95a674"
+}
