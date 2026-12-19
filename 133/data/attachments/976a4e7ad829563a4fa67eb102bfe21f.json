@@ -1,0 +1,10 @@
+{
+  "success": false,
+  "error": {
+    "code": "INVALID_FILTER_VALUE",
+    "message": "filter value is not valid for this field",
+    "details": "filter value is not valid for this field: \"bc4b4243mlrypsbvksgcvytdme4pievshssoab2xwf0k0rwreyl6dxv5ypg7nbwqq\" for \"address.country\" must be 1-64 characters"
+  },
+  "timestamp": "2026-12-19T13:56:04.876645872Z",
+  "request_id": "b0705f2d-fdc8-45b0-8911-40b417d62f05"
+}
