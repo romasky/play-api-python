@@ -1,0 +1,19 @@
+{
+  "date": "Mon, 21 Dec 2026 17:42:29 GMT",
+  "connection": "keep-alive",
+  "server": "cloudflare",
+  "access-control-allow-credentials": "true",
+  "access-control-allow-headers": "Content-Type, Authorization, X-Requested-With",
+  "access-control-allow-methods": "GET, POST, PUT, PATCH, DELETE, HEAD, OPTIONS",
+  "access-control-expose-headers": "Link, X-Total-Count, X-Request-ID",
+  "vary": "Origin",
+  "x-request-id": "cdd54259-1efb-433a-ab30-d1ea0d4cc57c",
+  "cache-control": "no-store, no-cache, must-revalidate, proxy-revalidate, max-age=0",
+  "pragma": "no-cache",
+  "expires": "0",
+  "cf-cache-status": "DYNAMIC",
+  "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=B%2BGCZYW6yWfDrysZ0CliiDSB7lvlre%2FRLXuNztf8fOmxlFAwzt1rU%2FJy3b8RzHsxdVcbxN7oXxQBihzueRI%2FWQE6mNwff8ceUbjuFySNCwrmwh9g7qSR%2BQn%2F7nFRedsZ5RY%3D\"}]}",
+  "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+  "cf-ray": "a6d8aeff0b83b15b-STL",
+  "alt-svc": "h3=\":443\"; ma=86400"
+}
