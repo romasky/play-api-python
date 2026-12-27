@@ -1,0 +1,10 @@
+{
+  "success": false,
+  "error": {
+    "code": "INVALID_FAIL_RATE",
+    "message": "fail_rate must be a finite number in 0.0-1.0",
+    "details": "fail_rate must be a finite number in 0.0-1.0: not a number: \"x\""
+  },
+  "timestamp": "2026-12-27T15:11:10.556989776Z",
+  "request_id": "3bd3bc3e-0aaf-4c65-8816-55e395b94e1a"
+}
