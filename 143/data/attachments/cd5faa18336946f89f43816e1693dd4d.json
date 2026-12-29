@@ -1,0 +1,10 @@
+{
+  "success": false,
+  "error": {
+    "code": "INVALID_FILTER_VALUE",
+    "message": "filter value is not valid for this field",
+    "details": "filter value is not valid for this field: \"root\" for \"role\" must be one of user, admin, moderator"
+  },
+  "timestamp": "2026-12-29T16:18:29.932405384Z",
+  "request_id": "74d31a1d-6b2b-4dcf-bba7-4bb52cdeb54d"
+}

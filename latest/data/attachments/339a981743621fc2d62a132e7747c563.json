@@ -1,0 +1,10 @@
+{
+  "success": false,
+  "error": {
+    "code": "VALIDATION_ERROR",
+    "message": "Invalid request body",
+    "details": "json: cannot unmarshal string into Go struct field JWTLoginRequest.access_ttl_seconds of type int"
+  },
+  "timestamp": "2026-12-29T16:20:01.461994408Z",
+  "request_id": "fb8252bb-ce6f-46c2-b4b4-a3b7b7110328"
+}
