@@ -1,0 +1,10 @@
+{
+  "success": false,
+  "error": {
+    "code": "VALIDATION_ERROR",
+    "message": "Invalid request body",
+    "details": "json: cannot unmarshal number into Go struct field SendToRequest.to of type string"
+  },
+  "timestamp": "2026-12-30T16:01:06.916381728Z",
+  "request_id": "ee503a46-45a5-43c3-9dab-c30ce13cc4cd"
+}
