@@ -1,0 +1,10 @@
+{
+  "success": false,
+  "error": {
+    "code": "INVALID_FILTER_VALUE",
+    "message": "filter value is not valid for this field",
+    "details": "filter value is not valid for this field: \"TRUE\" for \"is_active\" must be true or false"
+  },
+  "timestamp": "2026-12-31T16:04:31.186281464Z",
+  "request_id": "6e81a7d3-fe33-4495-8188-9fbedf5d0f7f"
+}
