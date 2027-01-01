@@ -1,0 +1,10 @@
+{
+  "success": false,
+  "error": {
+    "code": "INVALID_MULTIPART",
+    "message": "The body is not valid multipart/form-data",
+    "details": "Send the file as multipart/form-data with a `file` field (curl: -F \"file=@sample.png\")"
+  },
+  "timestamp": "2027-01-01T16:29:42.831313329Z",
+  "request_id": "2351ae92-92d9-4d26-9ec6-d747789503ee"
+}

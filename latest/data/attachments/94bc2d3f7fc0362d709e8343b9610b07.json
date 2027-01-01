@@ -1,0 +1,10 @@
+{
+  "success": false,
+  "error": {
+    "code": "INVALID_SORT_FIELD",
+    "message": "sort field is not sortable",
+    "details": "sort field is not sortable: sort field \"\" is not sortable; allowed: created_at, email, last_login_at, login_count, updated_at, username"
+  },
+  "timestamp": "2027-01-01T16:28:24.042846604Z",
+  "request_id": "58da97bf-cc49-4a53-9a1e-1a6ad64f80d8"
+}

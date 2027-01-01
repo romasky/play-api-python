@@ -1,0 +1,22 @@
+{
+  "date": "Fri, 01 Jan 2027 16:29:09 GMT",
+  "content-type": "application/json; charset=utf-8",
+  "transfer-encoding": "chunked",
+  "connection": "keep-alive",
+  "server": "cloudflare",
+  "access-control-allow-credentials": "true",
+  "access-control-allow-headers": "Content-Type, Authorization, X-Requested-With",
+  "access-control-allow-methods": "GET, POST, PUT, PATCH, DELETE, HEAD, OPTIONS",
+  "access-control-expose-headers": "Link, X-Total-Count, X-Request-ID",
+  "vary": "Origin",
+  "x-chaos-deterministic": "true",
+  "x-chaos-seed": "20",
+  "x-request-id": "7348b847-839f-4ca0-b1c4-03ec85226c15",
+  "cache-control": "no-store",
+  "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+  "cf-cache-status": "DYNAMIC",
+  "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=Fxsx9krFDRXQEohhEypIRUQ%2B2M8aRv7Z%2BB%2FGNGzdUT0xl9h2H9VT3wOqFJ186q0yHwhCYX8LxF6WPPNxY%2BLtbVPDJ65miWPV%2FJv9aH8n6xKSP%2Baux94nUfv%2BNFBqLAZYMZQ%3D\"}]}",
+  "content-encoding": "gzip",
+  "cf-ray": "a732e6b66b255e51-SEA",
+  "alt-svc": "h3=\":443\"; ma=86400"
+}

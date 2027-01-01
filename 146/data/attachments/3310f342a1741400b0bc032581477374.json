@@ -1,0 +1,10 @@
+{
+  "success": false,
+  "error": {
+    "code": "INVALID_FILTER_VALUE",
+    "message": "filter value is not valid for this field",
+    "details": "filter value is not valid for this field: \"neon\" for \"settings.theme\" must be one of light, dark, system"
+  },
+  "timestamp": "2027-01-01T16:28:26.613711643Z",
+  "request_id": "43f33d89-84eb-45e6-b6ce-9fd22c784862"
+}
