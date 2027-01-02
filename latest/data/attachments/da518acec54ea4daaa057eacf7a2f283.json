@@ -1,0 +1,23 @@
+{
+  "date": "Sat, 02 Jan 2027 15:10:31 GMT",
+  "content-type": "application/json; charset=utf-8",
+  "transfer-encoding": "chunked",
+  "connection": "keep-alive",
+  "server": "cloudflare",
+  "vary": "Accept-Encoding, Origin",
+  "access-control-allow-credentials": "true",
+  "access-control-allow-headers": "Content-Type, Authorization, X-Requested-With",
+  "access-control-allow-methods": "GET, POST, PUT, PATCH, DELETE, HEAD, OPTIONS",
+  "access-control-expose-headers": "Link, X-Total-Count, X-Request-ID",
+  "content-disposition": "attachment; filename=\"play-qa-openapi.json\"",
+  "x-request-id": "6d0cd292-dc47-4ffc-9050-9d14149a6b20",
+  "cache-control": "no-store, no-cache, must-revalidate, proxy-revalidate, max-age=0",
+  "pragma": "no-cache",
+  "expires": "0",
+  "content-encoding": "gzip",
+  "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+  "cf-cache-status": "DYNAMIC",
+  "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=akr1KI6Ae9%2Br6VRyh%2FYA7WkYlVhj7O1dWiVu%2FGThm6yx7fmlwk1bM6QECtWbTjjBZptIPQXBLL2Awf2Exvahj62XCSFx1oRlKjGykQNKWN0Vm2pqCE%2FHeHv70lC4YYZ%2BvLA%3D\"}]}",
+  "cf-ray": "a73ab0e43947e4f6-IAD",
+  "alt-svc": "h3=\":443\"; ma=86400"
+}

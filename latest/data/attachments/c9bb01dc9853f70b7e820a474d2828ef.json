@@ -1,0 +1,10 @@
+{
+  "success": false,
+  "error": {
+    "code": "VALIDATION_ERROR",
+    "message": "Invalid input",
+    "details": "items[0]: price must be a decimal number with at most 2 fraction digits (e.g. 10.00)"
+  },
+  "timestamp": "2027-01-02T15:11:49.090841398Z",
+  "request_id": "8530ac0d-8cbc-40f4-99cc-5dcfcd81cfea"
+}

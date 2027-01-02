@@ -1,0 +1,10 @@
+{
+  "success": false,
+  "error": {
+    "code": "INVALID_FAIL_STATUS",
+    "message": "fail_status must be an integer in 400-599",
+    "details": "fail_status must be an integer in 400-599: got 600"
+  },
+  "timestamp": "2027-01-02T15:12:07.64781303Z",
+  "request_id": "c9e38bc3-9ec1-4f20-b000-36a70edf25ff"
+}

@@ -1,0 +1,10 @@
+{
+  "success": false,
+  "error": {
+    "code": "INVALID_TOKEN_FORMAT",
+    "message": "Invalid token format",
+    "details": "the token is not a well-formed JWT: token is malformed: could not base64 decode signature: illegal base64 data at input byte 43"
+  },
+  "timestamp": "2027-01-02T15:13:40.388360718Z",
+  "request_id": "3bad8d90-fb68-4ceb-8ea2-db12c71acca2"
+}

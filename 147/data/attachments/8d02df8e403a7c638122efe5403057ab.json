@@ -1,0 +1,10 @@
+{
+  "success": false,
+  "error": {
+    "code": "INVALID_REDIRECT_TYPE",
+    "message": "redirect type must be one of 301, 302, 307, 308",
+    "details": "redirect type must be one of 301, 302, 307, 308: got empty value"
+  },
+  "timestamp": "2027-01-02T15:11:57.083433658Z",
+  "request_id": "3ca134cc-1553-4b06-9046-2f36ced9ce2a"
+}

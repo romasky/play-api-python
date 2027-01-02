@@ -1,0 +1,10 @@
+{
+  "success": false,
+  "error": {
+    "code": "INVALID_FILTER_VALUE",
+    "message": "filter value is not valid for this field",
+    "details": "filter value is not valid for this field: \"pirate\" for \"employment.status\" must be one of employed, unemployed, student, retired, freelancer"
+  },
+  "timestamp": "2027-01-02T15:11:26.631350352Z",
+  "request_id": "42f7005c-9f4f-49c7-b7f6-3d7bc2ca5f63"
+}
